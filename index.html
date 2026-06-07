@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Bookmark landing page</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar container">
+    <div class="logo">
+      <span class="text-logo-dark">BOOKMARK</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#login" class="btn btn-red">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <h1>A Simple Bookmark Manager</h1>
+        <p>A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-blue">Get it on Chrome</a>
+          <a href="#" class="btn btn-light">Get it on Firefox</a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <img src="./images/illustration-hero.svg" alt="Hero Illustration" class="hero-img">
+        <div class="bg-shape-right"></div>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <div class="section-header">
+        <h2>Features</h2>
+        <p>Our aim is to make it quick and easy for you to access your favourite websites. Your bookmarks sync between your devices so you can access them on the go.</p>
+      </div>
+
+      <div class="tabs-container">
+        <button class="tab-btn active">Simple Bookmarking</button>
+        <button class="tab-btn">Speedy Searching</button>
+        <button class="tab-btn">Easy Sharing</button>
+      </div>
+
+      <div class="tab-content">
+        <div class="tab-image-container">
+          <img src="./images/illustration-features-tab-1.svg" alt="Feature 1" class="tab-img">
+          <div class="bg-shape-left"></div>
+        </div>
+        <div class="tab-text">
+          <h3>Bookmark in one click</h3>
+          <p>Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.</p>
+          <a href="#" class="btn btn-blue">More Info</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="download container">
+      <div class="section-header">
+        <h2>Download the extension</h2>
+        <p>We've got more browsers in the pipeline. Please do let us know if you've got a favourite you'd like us to prioritize.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card chrome-card">
+          <div class="card-content">
+            <img src="./images/logo-chrome.svg" alt="Chrome Logo" class="card-icon">
+            <h3>Add to Chrome</h3>
+            <p>Minimum version 62</p>
+          </div>
+          <div class="card-action">
+            <a href="#" class="btn btn-blue">Add & Install Extension</a>
+          </div>
+        </div>
+
+        <div class="card firefox-card">
+          <div class="card-content">
+            <img src="./images/logo-firefox.svg" alt="Firefox Logo" class="card-icon">
+            <h3>Add to Firefox</h3>
+            <p>Minimum version 55</p>
+          </div>
+          <div class="card-action">
+            <a href="#" class="btn btn-blue">Add & Install Extension</a>
+          </div>
+        </div>
+
+        <div class="card opera-card">
+          <div class="card-content">
+            <img src="./images/logo-opera.svg" alt="Opera Logo" class="card-icon">
+            <h3>Add to Opera</h3>
+            <p>Minimum version 46</p>
+          </div>
+          <div class="card-action">
+            <a href="#" class="btn btn-blue">Add & Install Extension</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+        <p>Here are some of our FAQs. If you have any other questions you'd like answered please feel free to email us.</p>
+      </div>
+
+      <div class="accordion-wrapper">
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>What is Bookmark?</span>
+            <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path fill="none" stroke="#5267DF" stroke-width="3" d="M1 1l8 8 8-8"/></svg>
+          </div>
+          <div class="accordion-body">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce tincidunt justo eget ultricies fringilla. Phasellus blandit ipsum quis quam ornare mattis.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>How can I request a new browser?</span>
+            <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path fill="none" stroke="#5267DF" stroke-width="3" d="M1 1l8 8 8-8"/></svg>
+          </div>
+          <div class="accordion-body">
+            <p>Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>Is there a mobile app?</span>
+            <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path fill="none" stroke="#5267DF" stroke-width="3" d="M1 1l8 8 8-8"/></svg>
+          </div>
+          <div class="accordion-body">
+            <p>Sed consectetur quam id neque fermentum accumsan. Praesent luctus tortor ante, tristique sodales ac varius in. Fusce vel mi sed lectus.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>What about other Chromium browsers?</span>
+            <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="12"><path fill="none" stroke="#5267DF" stroke-width="3" d="M1 1l8 8 8-8"/></svg>
+          </div>
+          <div class="accordion-body">
+            <p>Integer dignissim ac risus quis auctor. In hac habitasse platea dictumst. Integer blandit a lorem id eleifend.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-action">
+        <a href="#" class="btn btn-blue">More Info</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-cta">
+      <div class="cta-content">
+        <p class="cta-joined">35,000+ ALREADY JOINED</p>
+        <h2>Stay up-to-date with what we're doing</h2>
+        <form class="contact-form">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-red">Contact Us</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-nav-bar">
+      <div class="container footer-nav-container">
+        <div class="footer-left">
+          <span class="text-logo-light">BOOKMARK</span>
+          <div class="footer-links">
+            <a href="#features">FEATURES</a>
+            <a href="#pricing">PRICING</a>
+            <a href="#contact">CONTACT</a>
+          </div>
+        </div>
+        <div class="social-icons">
+          <a href="#"><img src="./images/icon-facebook.svg" alt="Facebook"></a>
+          <a href="#"><img src="./images/icon-twitter.svg" alt="Twitter"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="https://github.com/shaibuamade-dev">Amade Shaibu</a>.
+    </div>
+  </footer>
+
+</body>
+</html>
